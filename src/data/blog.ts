@@ -2171,6 +2171,110 @@ export const stories: Story[] = [
       shopLabel: 'Comprar Las mil y una noches en Librerías Gandhi',
       shopLinks: [],
     },
+  
+  
+    {
+      slug: 'historia-de-feliz-bello-y-feliz-bella',
+      title: 'Historia de Feliz-Bello y Feliz-Bella',
+      originalTitle:
+        'Título original individual en árabe no verificado. La edición española consultada lo presenta como «Historia de Feliz-Bello y Feliz-Bella».',
+      collection: 'Las mil y una noches',
+      collectionDetail: 'Tomo VII. Comprende las noches 237 a 248.',
+      literaryAuthor:
+        'Anónimo; relato perteneciente a la tradición narrativa de Las mil y una noches.',
+      written:
+        'Fecha de composición individual desconocida. El relato forma parte de una colección de origen tradicional que se desarrolló y transmitió durante siglos. No existe una fecha confirmada para la escritura de esta historia en particular.',
+      authorId: 'dario',
+      publishedAt: '2026-11-25',
+      plannedDate: '2026-11-25',
+      status: 'published',
+      excerpt:
+        'Una historia de amor, separación y perseverancia en la que Feliz-Bello emprende un largo camino para reencontrarse con Feliz-Bella.',
+      characters: [
+        {
+          name: 'Feliz-Bello',
+          description:
+            'Hijo del mercader Primavera. Crece junto a Feliz-Bella y, al separarse de ella, emprende una búsqueda para recuperarla.',
+        },
+        {
+          name: 'Feliz-Bella',
+          description:
+            'Hija de Prosperidad. Es criada junto a Feliz-Bello y desarrolla con él un vínculo afectivo que se convierte en amor.',
+        },
+        {
+          name: 'Primavera',
+          description:
+            'Mercader de la ciudad de Kufa y padre de Feliz-Bello. Compra a Prosperidad y a su hija para que ambas vivan en su hogar.',
+        },
+        {
+          name: 'Prosperidad',
+          description:
+            'Madre de Feliz-Bella. Es comprada por Primavera y llega a vivir en su casa junto con su hija.',
+        },
+        {
+          name: 'Sett Zahia',
+          description:
+            'Personaje que ayuda a Feliz-Bello durante los acontecimientos que conducen al reencuentro de los protagonistas.',
+        },
+        {
+          name: 'Abd el-Malek',
+          description:
+            'Califa que recibe a Feliz-Bella en su palacio después de que el gobernador de Kufa la envía como regalo.',
+        },
+        {
+          name: 'El gobernador de Kufa',
+          description:
+            'Autoridad de la ciudad que interviene en la separación de los protagonistas y envía a Feliz-Bella al califa.',
+        },
+      ],
+      summary: [
+        'En la ciudad de Kufa, un rico mercader llamado Primavera tiene un hijo al que llama Feliz-Bello. Poco después compra a una mujer llamada Prosperidad y a su pequeña hija Fortuna, a quien la esposa del mercader decide llamar Feliz-Bella. Los dos niños crecen juntos y desarrollan un vínculo muy especial.',
+        'Con el paso de los años, Feliz-Bello y Feliz-Bella se enamoran. Sin embargo, su felicidad se ve interrumpida cuando una mujer los separa y Feliz-Bella termina en manos del gobernador de Kufa, quien la envía como regalo al califa Abd el-Malek.',
+        'Al descubrir la desaparición de Feliz-Bella, Feliz-Bello decide buscarla. Durante su recorrido enfrenta dificultades, utiliza su inteligencia y recurre a diferentes estrategias para acercarse al lugar donde ella se encuentra.',
+        'Con ayuda de Sett Zahia y gracias a su perseverancia, Feliz-Bello logra avanzar en su búsqueda. La historia presenta las dificultades que atraviesan los protagonistas y muestra cómo el amor, la astucia y la solidaridad pueden ayudar a enfrentar situaciones adversas.',
+      ],
+      lessons: [
+        'La perseverancia permite enfrentar las dificultades: Feliz-Bello no abandona la búsqueda de Feliz-Bella a pesar de los obstáculos que encuentra en su camino.',
+        'La inteligencia y la creatividad ayudan a resolver problemas: ante situaciones complicadas, pensar con cuidado y encontrar distintas alternativas puede abrir nuevas oportunidades.',
+        'La solidaridad puede cambiar el destino de las personas: la ayuda que recibe Feliz-Bello demuestra la importancia de apoyar a quienes atraviesan momentos difíciles.',
+      ],
+      audio: null,
+      illustration: '/ilustraciones/feliz-bello-portada.jpg',
+      illustrationAlt:
+        'Ilustración de portada de la Historia de Feliz-Bello y Feliz-Bella.',
+      illustrations: [
+        {
+          src: '/ilustraciones/feliz-bello-portada.jpg',
+          alt: 'Ilustración de portada de la Historia de Feliz-Bello y Feliz-Bella.',
+          caption: 'Portada de la historia de Feliz-Bello y Feliz-Bella.',
+        },
+        {
+          src: '/ilustraciones/feliz-bello-2.jpg',
+          alt: 'Segunda ilustración de la Historia de Feliz-Bello y Feliz-Bella.',
+          caption: 'Segunda ilustración del relato.',
+        },
+        {
+          src: '/ilustraciones/feliz-bello-3.jpg',
+          alt: 'Tercera ilustración de la Historia de Feliz-Bello y Feliz-Bella.',
+          caption: 'Tercera ilustración del relato.',
+        },
+      ],
+      sources: [
+        {
+          label: 'Historia de Feliz-Bello y Feliz-Bella — Wikisource',
+          url: 'https://es.wikisource.org/wiki/Las_mil_y_una_noches:237',
+        },
+        {
+          label: 'El libro de las mil noches y una noche, tomo VII — Project Gutenberg',
+          url: 'https://www.gutenberg.org/files/74065/74065-h/74065-h.htm',
+        },
+      ],
+      shop:
+        'https://www.libreriadante.com.mx/product-page/las-mil-y-una-noches-7',
+      shopLabel:
+        'Consultar Las mil y una noches en Librería Dante. Confirmar que la edición incluya el tomo VII.',
+      shopLinks: [],
+    },
 ];
 
 export const schedule = Array.from({ length: 24 }, (_, index) => ({
