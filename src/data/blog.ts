@@ -2238,7 +2238,7 @@ export const stories: Story[] = [
         'La inteligencia y la creatividad ayudan a resolver problemas: ante situaciones complicadas, pensar con cuidado y encontrar distintas alternativas puede abrir nuevas oportunidades.',
         'La solidaridad puede cambiar el destino de las personas: la ayuda que recibe Feliz-Bello demuestra la importancia de apoyar a quienes atraviesan momentos difíciles.',
       ],
-      audio: null,
+      audio: '/audio/feliz-bello-y-feliz-bella.mp3',
       illustration: '/ilustraciones/feliz-bello-portada.jpg',
       illustrationAlt:
         'Ilustración de portada de la Historia de Feliz-Bello y Feliz-Bella.',
