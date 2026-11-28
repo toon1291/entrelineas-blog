@@ -1956,6 +1956,117 @@ export const stories: Story[] = [
       shopLinks: [],
     },
     {
+      slug: 'aventuras-del-poeta-abu-nowas',
+      title: 'Aventuras del poeta Abu-Nowas',
+      originalTitle:
+        'Aventure du poète Abou-Nowas (título de la traducción francesa de Joseph-Charles Mardrus; tomo VI, 1901).',
+      spanishName: 'Aventuras del poeta Abu-Nowas',
+      collection: 'Las mil y una noches',
+      collectionDetail:
+        'Las mil y una noches. El episodio aparece en las noches 287 a 290 de la versión consultada.',
+      literaryAuthor: 'Anónimo.',
+      written:
+        'Fecha exacta de composición desconocida. La traducción francesa de Joseph-Charles Mardrus se publicó en 1901.',
+      authorId: 'ismael',
+      publishedAt: '2026-11-28',
+      plannedDate: '2026-11-28',
+      status: 'published',
+      excerpt:
+        'El califa Harún al-Rashid llama al ingenioso poeta Abu-Nowas para que lo ayude a resolver una situación insólita y termine animando la noche con sus versos.',
+      characters: [
+        {
+          name: 'Abu-Nowas',
+          description:
+            'Poeta conocido por su ingenio y por improvisar versos para entretener al califa.',
+        },
+        {
+          name: 'Harún al-Rashid',
+          description:
+            'Califa de Bagdad que busca la compañía del poeta cuando tiene preocupaciones.',
+        },
+        {
+          name: 'La joven del pabellón',
+          description:
+            'Mujer apartada en un pabellón por decisión de Sett Zobeida; explica su situación al califa.',
+        },
+        {
+          name: 'El-Amín',
+          description:
+            'Hijo del califa, quien había comprado a la joven con la intención de ofrecérsela a su padre.',
+        },
+        {
+          name: 'Sett Zobeida',
+          description:
+            'Esposa del califa, que interviene para impedir el regalo de la joven.',
+        },
+        {
+          name: 'Giafar y Massrur',
+          description:
+            'Servidores del califa que participan en los acontecimientos del palacio.',
+        },
+      ],
+      summary: [
+        'Una noche de insomnio, el califa Harún al-Rashid encuentra a una joven aislada en un pabellón. Ella le explica que El-Amín la había comprado para ofrecérsela, pero Sett Zobeida devolvió el dinero y ordenó que la mantuvieran apartada. El califa promete atender su situación y manda llamar al poeta Abu-Nowas, a quien suele buscar para distraerse con sus versos.',
+        'El enviado encuentra a Abu-Nowas en una taberna. El poeta explica que no puede marcharse porque prometió una recompensa a un joven conocido y aún no puede pagarla. Cuando el mensajero ve al joven y escucha los versos improvisados por Abu-Nowas, regresa al palacio a informar al califa.',
+        'Ya en presencia del califa y de la joven, Abu-Nowas improvisa versos inspirados en las túnicas de distintos colores que viste el joven. El califa también bromea con el poeta y lo asusta fingiendo que va a castigarlo.',
+        'Massrur conduce a Abu-Nowas por el palacio para cumplir la orden. El poeta, incluso en esa situación, responde con humor ante Giafar. El califa oye la ocurrencia, se ríe, lo perdona y le entrega un manto de honor y una recompensa.',
+      ],
+      lessons: [
+        'El ingenio y la creatividad pueden ayudar a responder ante situaciones inesperadas y aliviar tensiones.',
+        'El poder debe ejercerse con responsabilidad: una broma o una orden de una autoridad puede causar temor real a quien la recibe.',
+        'Escuchar la explicación de las personas involucradas ayuda a comprender una situación antes de juzgarla.',
+      ],
+      audio: '/audio/Abu-Nowas.mp3',
+      illustration: '/ilustraciones/abu-nowas.JPG',
+      illustrationAlt:
+        'Abu-Nowas sentado junto a una joven que sostiene una jarra.',
+      illustrations: [
+        {
+          src: '/ilustraciones/abu-nowas.JPG',
+          alt: 'Abu-Nowas sentado junto a una joven que sostiene una jarra.',
+          caption: 'Fuente de la imagen: BBC.',
+        },
+        {
+          src: '/ilustraciones/abu-nowas2.jpg',
+          alt: 'Miniatura histórica de Maqamat al-Hariri con personajes y animales ante una ciudad.',
+          caption: 'Miniatura de Maqamat al-Hariri. Fuente: Encyclopaedia Britannica.',
+        },
+      ],
+      sources: [
+        {
+          label: 'Wikisource — Aventuras del poeta Abu-Nowas, noches 287–288',
+          url: 'https://es.wikisource.org/wiki/Las_mil_y_una_noches:280',
+        },
+        {
+          label: 'Wikisource — Continuación, noche 288',
+          url: 'https://es.wikisource.org/wiki/Las_mil_y_una_noches:281',
+        },
+        {
+          label: 'Wikisource — Cierre del episodio, noche 290',
+          url: 'https://es.wikisource.org/wiki/Las_mil_y_una_noches:282',
+        },
+        {
+          label:
+            'Wikisource en francés — Aventure du poète Abou-Nowas, traducción de Joseph-Charles Mardrus',
+          url: 'https://fr.wikisource.org/wiki/Le_Livre_des_mille_nuits_et_une_nuit/Tome_06/Aventure_du_po%C3%A8te_Abou-Nowas',
+        },
+        {
+          label: 'BBC — imagen de Abu-Nowas',
+          url: 'https://ychef.files.bbci.co.uk/1280x720/p05mwy1n.jpg',
+        },
+        {
+          label: 'Encyclopaedia Britannica — miniatura de Maqamat al-Hariri',
+          url: 'https://cdn.britannica.com/16/43316-050-E58BC81C/Discussion-village-maqamah-miniature-Maqamat-al-Hariri-Bibliotheque.jpg',
+        },
+      ],
+      contentNote:
+        'Publicación del 28 de noviembre de 2026. Las dos imágenes incluyen su fuente indicada. El relato contiene referencias adultas y consumo de alcohol; el resumen evita detalles explícitos.',
+      shop:
+        'https://www.gandhi.com.mx/las-mil-y-una-noches-9786071411716/p',
+      shopLabel: 'Comprar Las mil y una noches en Librerías Gandhi',
+      shopLinks: [],
+    },
+    {
       slug: 'historia-de-la-docta-simpatia',
       title: 'Historia de la docta simpatía',
       originalTitle:
