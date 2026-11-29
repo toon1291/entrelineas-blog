@@ -2275,6 +2275,86 @@ export const stories: Story[] = [
         'Consultar Las mil y una noches en Librería Dante. Confirmar que la edición incluya el tomo VII.',
       shopLinks: [],
     },
+      {
+      slug: 'historia-de-grano-de-belleza',
+      title: 'Historia de Grano-de-Belleza',
+      originalTitle: 'Historia de Grano-de-Belleza',
+      spanishName: 'Historia de Grano-de-Belleza',
+      collection: 'Las mil y una noches',
+      collectionDetail:
+        'Las mil y una noches, cuyo título en árabe es Alf layla wa-layla. Versión de J. C. Mardrus traducida al español por Vicente Blasco Ibáñez (Tomo VII).',
+      literaryAuthor: 'Anónimo.',
+      written:
+        'Fecha exacta desconocida; relato perteneciente a la tradición narrativa medieval.',
+      authorId: 'elizabeth',
+      publishedAt: '2026-11-26',
+      plannedDate: '2026-11-26',
+      status: 'published',
+      excerpt:
+        'Alaeddín, apodado Grano-de-Belleza, es un joven hermoso y muy esperado por sus padres que sale a vivir aventuras. Su camino lo lleva por varias ciudades, entre amores, separaciones y acusaciones injustas, hasta volver a Bagdad.',
+      characters: [
+        {
+          name: 'Grano-de-Belleza (Alaeddín)',
+          description:
+            'Joven de gran belleza, hijo muy deseado de una familia de mercaderes. Sus aventuras amorosas y sus desgracias forman el hilo del relato.',
+        },
+        {
+          name: 'Schamseddín',
+          description:
+            'Padre de Grano-de-Belleza, mercader que lo lleva consigo para enseñarle el oficio.',
+        },
+        {
+          name: 'El visir Giafar',
+          description:
+            'Personaje de la corte de Bagdad con quien Grano-de-Belleza se relaciona hacia el final de la historia.',
+        },
+        {
+          name: 'Yasmine',
+          description:
+            'Mujer que acompaña a Grano-de-Belleza cuando se resuelven sus problemas en Bagdad.',
+        },
+      ],
+      summary: [
+        'Grano-de-Belleza nace después de una larga espera y crece protegido por sus padres, que temen que la admiración de los demás le atraiga el mal de ojo. Su padre, el mercader Schamseddín, lo lleva más tarde de viaje para enseñarle el oficio.',
+        'Ya joven, Grano-de-Belleza sale a vivir aventuras. Pasa por distintas ciudades, conoce a la mujer que será su gran amor y vive separaciones y pérdidas durante años.',
+        'En Bagdad es acusado injustamente, pero logra demostrar su inocencia. El relato termina con su regreso triunfal a la ciudad.',
+      ],
+      lessons: [
+        'Una acusación injusta puede acabar aclarándose si se mantiene la perseverancia.',
+        'Las separaciones largas no siempre significan que los lazos de afecto se hayan perdido.',
+        'La belleza y la buena fortuna no evitan los problemas; lo que sigue importando es cómo se enfrentan.',
+      ],
+      audio: null,
+      illustration: '/ilustraciones/belle.jpg',
+      illustrationAlt: 'Ilustración de Grano-de-Belleza.',
+      illustrations: [
+        {
+          src: '/ilustraciones/belle.jpg',
+          alt: 'Ilustración de Grano-de-Belleza.',
+          caption: 'Grano-de-Belleza.',
+        },
+        {
+          src: '/ilustraciones/belle2.jpg',
+          alt: 'Segunda ilustración de la historia de Grano-de-Belleza.',
+          caption: 'Una escena de la historia de Grano-de-Belleza.',
+        },
+      ],
+      sources: [
+        {
+          label: 'El libro de las mil noches y una noche, tomo 7 – Project Gutenberg',
+          url: 'https://www.gutenberg.org/ebooks/74065',
+        },
+        {
+          label: 'Histoire de Grain-de-beauté (versión original en francés) – Wikisource',
+          url: 'https://fr.wikisource.org/wiki/Le_Livre_des_mille_nuits_et_une_nuit/Tome_05/Histoire_de_Grain-de-beaut%C3%A9',
+        },
+      ],
+      contentNote:
+        'Relato con temas adultos propios de la versión de Mardrus: amor, deseo, engaños y violencia.',
+      shop: 'https://www.gandhi.com.mx/las-mil-y-una-noches-9786071411716/p',
+      shopLabel: 'Comprar Las mil y una noches en Librerías Gandhi',
+      shopLinks: [],
+    },
 ];
 
 export const schedule = Array.from({ length: 24 }, (_, index) => ({
