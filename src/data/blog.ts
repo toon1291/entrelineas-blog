@@ -833,7 +833,7 @@ export const stories: Story[] = [
       'Una mentira puede causar daños mayores de lo imaginado. La historia inventada sobre la manzana desencadena una serie de acontecimientos que terminan en tragedia.',
       'La verdad debe buscarse antes de juzgar. Es importante investigar, escuchar y comprobar los hechos antes de acusar a alguien.',
     ],
-    audio: null,
+    audio: '/audio/historia-de-la-mujer-despedazada-las-tres-manzanas-y-el-negro-rihan.m4a',
     illustration: '/ilustraciones/portada-tres-manzanas.png',
     illustrationAlt:
       'Mujer retratada en la entrada de una casa, ilustración para el cuento de las tres manzanas.',
@@ -879,7 +879,7 @@ export const stories: Story[] = [
       },
     ],
     contentNote:
-      'Publicación realizada el 12 de noviembre de 2026. El audio de solo voz queda pendiente de incorporar.',
+      'Publicación realizada el 12 de noviembre de 2026. Audio de solo voz incorporado.',
     shop:
       'https://www.libreriadante.com.mx/product-page/las-mil-y-una-noches-para-niños?utm_source=chatgpt.com',
     shopLabel: 'Librería Dante',
@@ -1407,7 +1407,7 @@ export const stories: Story[] = [
       'El abuso de poder puede provocar daños irreversibles. La madre de la joven utiliza su autoridad para resolver un problema familiar mediante una decisión que perjudica gravemente a Sauab. El relato demuestra cómo el poder, cuando no tiene límites éticos, puede convertirse en una herramienta de injusticia.',
       'El miedo a las apariencias puede conducir a decisiones equivocadas. La preocupación por conservar la reputación de la familia lleva a ocultar la verdad y a tomar medidas extremas. Esta situación invita a reflexionar sobre las consecuencias de dar mayor importancia a la imagen social que al bienestar de las personas.',
     ],
-    audio: null,
+    audio: '/audio/el-negro-sauab-primer-eunuco-sudanes.m4a',
     illustration: '/ilustraciones/sauab-portada.png',
     illustrationAlt:
       'Portada verde de Las mil noches y una noche, con cinco figuras en un recuadro dorado.',
@@ -2355,6 +2355,128 @@ export const stories: Story[] = [
       shopLabel: 'Comprar Las mil y una noches en Librerías Gandhi',
       shopLinks: [],
     },
+  {
+    slug: 'historia-de-kamaralzaman-y-la-princesa-budur',
+    title:
+      'Historia de Kamaralzamán y la princesa Budur, la luna más bella entre todas las lunas',
+    originalTitle:
+      'حكاية قمر الزمان مع الملكة بدور (Historia de Qamar al-Zamán y la reina Budur), título de una edición árabe.',
+    spanishName:
+      'Historia de Kamaralzamán y la princesa Budur, la luna más bella entre todas las lunas.',
+    collection: 'Las mil y una noches',
+    collectionDetail: 'Las mil y una noches, cuyo título en árabe es Alf layla wa-layla.',
+    literaryAuthor: 'Anónimo.',
+    written: 'Fecha exacta desconocida.',
+    authorId: 'oscar',
+    publishedAt: '2026-11-24',
+    plannedDate: '2026-11-24',
+    status: 'published',
+    excerpt:
+      'Un encuentro mágico une al príncipe Kamaralzamán y a la princesa Budur. Cuando un ave se lleva un talismán y los separa, ambos deben abrirse camino en tierras desconocidas para volver a encontrarse.',
+    characters: [
+      {
+        name: 'Kamaralzamán',
+        description:
+          'Hijo del rey Schahramán. Se enamora de Budur y se separa de ella al perseguir al ave que se lleva el talismán.',
+      },
+      {
+        name: 'Budur',
+        description:
+          'Hija del rey Ghayur. Tras la desaparición de su esposo, toma su identidad y demuestra que puede gobernar la isla de Ébano.',
+      },
+      {
+        name: 'Maimuna y Danhasch',
+        description: 'Seres sobrenaturales que reúnen a los protagonistas para comparar su belleza.',
+      },
+      {
+        name: 'Marzauán',
+        description:
+          'Compañero de infancia de Budur que busca a Kamaralzamán y lo ayuda a llegar al reino de la princesa.',
+      },
+      {
+        name: 'Armanos',
+        description:
+          'Rey de la isla de Ébano y padre de Hayat-Alnefus. Recibe a Budur creyendo que es Kamaralzamán.',
+      },
+      {
+        name: 'Hayat-Alnefus',
+        description:
+          'Hija del rey Armanos y confidente de Budur. Guarda su secreto y la apoya durante la ausencia del príncipe.',
+      },
+    ],
+    summary: [
+      'Kamaralzamán, hijo del rey Schahramán, se niega a casarse y su padre lo encierra en una torre. Lejos de allí, la princesa Budur, hija del rey Ghayur, también rechaza los matrimonios que le proponen.',
+      'Una noche, dos seres sobrenaturales, Maimuna y Danhasch, reúnen a los jóvenes para decidir cuál de los dos es más hermoso. Cada uno despierta mientras el otro duerme y toma el anillo del otro como recuerdo. Cuando vuelven a separarlos, los anillos son la única prueba que tienen de aquel encuentro.',
+      'Marzauán, un joven que creció junto a Budur, averigua quién es el príncipe y lo ayuda a llegar hasta ella. Los dos se reencuentran y se casan. Tiempo después, mientras viajan hacia el reino del padre de Kamaralzamán, un ave arrebata el talismán de Budur. El príncipe corre tras ella y termina lejos del campamento.',
+      'Budur se viste con la ropa de su esposo y toma su identidad para continuar el viaje. En la isla de Ébano, el rey Armanos cree que ella es Kamaralzamán y le ofrece la mano de su hija, Hayat-Alnefus. Budur le revela su secreto a la joven, quien decide ayudarla.',
+      'Kamaralzamán recupera el talismán y lo guarda en un recipiente con aceitunas. El recipiente llega a la isla de Ébano, donde Budur reconoce la joya y encuentra una pista para dar con su esposo. Gracias a ese hallazgo, los dos consiguen reunirse.',
+    ],
+    lessons: [
+      'Elegir con quién casarse es una decisión personal. Kamaralzamán y Budur rechazan los matrimonios que sus familias quieren imponerles. Cuando se casan, lo hacen porque ambos desean estar juntos.',
+      'El ingenio ayuda a salir adelante en una situación difícil. Cuando Kamaralzamán desaparece, Budur toma una decisión arriesgada para continuar el viaje y termina asumiendo la responsabilidad de gobernar.',
+      'La confianza se demuestra con acciones. Marzauán recorre tierras lejanas para ayudar a Budur, mientras que Hayat-Alnefus guarda su secreto cuando revelarlo podría ponerla en peligro.',
+    ],
+    audio: '/audio/historia-de-kamaralzaman-y-la-princesa-budur.m4a',
+    illustration: '/ilustraciones/kamaralzaman-budur-portada.png',
+    illustrationAlt:
+      'Un joven con turbante azul se arrodilla ante una princesa en un jardín iluminado por faroles.',
+    illustrations: [
+      {
+        src: '/ilustraciones/kamaralzaman-budur-1.png',
+        alt: 'Una joven acaricia a un caballo blanco con dos torres al fondo.',
+        caption: 'Una joven y su caballo',
+      },
+      {
+        src: '/ilustraciones/kamaralzaman-budur-2.png',
+        alt: 'Un joven de pie conversa con un rey sentado en su trono.',
+        caption: 'Audiencia en el palacio',
+      },
+      {
+        src: '/ilustraciones/kamaralzaman-budur-3.png',
+        alt: 'Un hombre mayor ofrece un bastón ornamentado a un jinete frente a un palacio.',
+        caption: 'Encuentro a las puertas del palacio',
+      },
+      {
+        src: '/ilustraciones/kamaralzaman-budur-4.png',
+        alt: 'Un joven se aferra a la pata de un ave gigante sobre un paraje rocoso.',
+        caption: 'El vuelo del ave gigante',
+      },
+    ],
+    sources: [
+      {
+        label: 'Edición árabe de Las mil y una noches',
+        url: 'https://www.safahat.org/books/36973840/41/',
+      },
+      {
+        label: 'Edición española del cuento',
+        url: 'https://es.wikisource.org/wiki/Las_mil_y_una_noches%3A201',
+      },
+      {
+        label: 'Texto árabe del episodio de los anillos',
+        url: 'https://mc.dlib.nyu.edu/files/books/columbia_aco003178/columbia_aco003178_lo.pdf',
+      },
+      {
+        label: 'El viaje y el talismán en la edición española',
+        url: 'https://es.wikisource.org/wiki/Las_mil_y_una_noches%3A221',
+      },
+      {
+        label: 'La llegada de Budur a la isla de Ébano',
+        url: 'https://es.wikisource.org/wiki/Las_mil_y_una_noches%3A224',
+      },
+      {
+        label: 'El hallazgo del talismán',
+        url: 'https://es.wikisource.org/wiki/Las_mil_y_una_noches%3A231',
+      },
+      {
+        label: 'Continuación del cuento',
+        url: 'https://www.gutenberg.org/files/74065/74065-h/74065-h.htm',
+      },
+    ],
+    contentNote: 'El relato aborda la presión familiar para casarse y el encierro.',
+    shop: 'https://www.gandhi.com.mx/las-mil-y-una-noches-9786071411716/p',
+    shopLabel: 'Comprar Las mil y una noches en Librerías Gandhi',
+    shopLinks: [],
+  },
 ];
 
 export const schedule = Array.from({ length: 24 }, (_, index) => ({

@@ -7,8 +7,6 @@ interface AudioPlayerProps {
   src: string;
 }
 
-const fallbackDuration = 159;
-
 function formatTime(seconds: number): string {
   if (!Number.isFinite(seconds)) {
     return '0:00';
@@ -37,7 +35,9 @@ export default function AudioPlayer({
       return;
     }
 
-    const updateDuration = () => setDuration(audio.duration);
+    const updateDuration = () => {
+      setDuration(Number.isFinite(audio.duration) ? audio.duration : 0);
+    };
     const updateTime = () => setCurrentTime(audio.currentTime);
     const stopPlaying = () => setIsPlaying(false);
 
@@ -45,6 +45,7 @@ export default function AudioPlayer({
     audio.addEventListener('durationchange', updateDuration);
     audio.addEventListener('timeupdate', updateTime);
     audio.addEventListener('ended', stopPlaying);
+    updateDuration();
 
     return () => {
       audio.removeEventListener('loadedmetadata', updateDuration);
@@ -88,15 +89,6 @@ export default function AudioPlayer({
         ref={audioRef}
         preload="metadata"
         src={src}
-        onLoadedMetadata={(event) =>
-          setDuration(event.currentTarget.duration)
-        }
-        onDurationChange={(event) =>
-          setDuration(event.currentTarget.duration)
-        }
-        onLoadedData={(event) =>
-          setDuration(event.currentTarget.duration)
-        }
       >
         Tu navegador no admite audio.
       </audio>
@@ -105,9 +97,10 @@ export default function AudioPlayer({
         className="story-audio-progress"
         type="range"
         min="0"
-        max={duration || fallbackDuration}
+        max={duration}
         step="0.1"
-        value={Math.min(currentTime, duration || fallbackDuration)}
+        value={Math.min(currentTime, duration)}
+        disabled={duration === 0}
         onChange={(event) => handleSeek(event.target.value)}
         aria-label="Progreso del audio"
       />
@@ -126,7 +119,7 @@ export default function AudioPlayer({
 
         <span className="story-audio-time">
           {formatTime(currentTime)} /{' '}
-          {formatTime(duration || fallbackDuration)}
+          {duration > 0 ? formatTime(duration) : '—'}
         </span>
       </div>
     </div>
