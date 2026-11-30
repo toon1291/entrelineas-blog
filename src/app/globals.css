@@ -528,6 +528,10 @@
     gap: 14px;
   }
 
+  .gallery-image-link img {
+    aspect-ratio: auto 2 / 3;
+  }
+
   .gallery-card figcaption {
     padding: 12px;
     font-size: 11px;
@@ -545,6 +549,11 @@
 
   .story-audio {
     padding-inline: 10px;
+  }
+
+  .story-audio-play {
+    width: 44px;
+    height: 44px;
   }
 
   .story-audio-caption {
