@@ -271,7 +271,7 @@ export const stories: Story[] = [
       'Los consejos deben evaluarse. Una recomendación puede tener consecuencias graves, incluso cuando proviene de alguien con autoridad. Pensar por cuenta propia y valorar los riesgos ayuda a tomar mejores decisiones.',
       'El miedo no tiene que paralizarnos. Reconocer un peligro permite buscar una salida. En el relato, el príncipe encuentra fortaleza en su fe; esta situación invita a reflexionar sobre nuestros propios recursos para afrontar momentos difíciles.',
     ],
-    audio: null,
+    audio: '/audio/audio1.mpeg',
     illustration: '/ilustraciones/portada-principe-vampiro.png',
     illustrationAlt:
       'Portada ilustrada de Las mil y una noches, edición de Plutón Ediciones.',
@@ -1080,7 +1080,7 @@ export const stories: Story[] = [
     'La inteligencia y la observación pueden ayudar a resolver problemas. La intervención del barbero demuestra que la astucia y el razonamiento pueden ser fundamentales para aclarar una situación complicada.',
   ],
 
-  audio: null,
+  audio: '/audio/audio2.mp3',
 
   illustration: '/ilustraciones/jorobado.jpg',
   illustrationAlt:
@@ -1511,7 +1511,7 @@ export const stories: Story[] = [
     'La falta de comprensión y comunicación puede provocar malentendidos y situaciones dolorosas.',
     'Las experiencias difíciles pueden convertirse en aprendizajes que nos ayudan a madurar y a valorar los sentimientos de los demás.'
   ],
-  audio: null,
+  audio: '/audio/audio3.mp3',
    illustration: '/ilustraciones/aziz-aziza-diadema.jpg',
   illustrationAlt:
     'Ilustración de Aziz, Aziza y el príncipe Diadema en una escena inspirada en Las mil y una noches.',
