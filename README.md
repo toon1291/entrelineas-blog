@@ -35,7 +35,7 @@ El primer cuento está como BORRADOR: activa «Ver borradores» en el inicio par
 ## Agregar una publicación
 Duplica el primer objeto del arreglo `stories`, conserva su estructura y completa todos los campos. Usa un `slug` único sin espacios ni acentos y un `authorId` válido de `members`. Para varios párrafos utiliza el arreglo `summary`. Cada publicación debe contener tres elementos en `lessons`. No uses HTML en los textos: React los presenta como texto y los escapa.
 
-Guarda la voz en `public/audio/nombre.mp3` y configura `audio: '/audio/nombre.mp3'`. La grabación debe incluir la MISMA ficha, resumen y enseñanzas. Guarda una ilustración autorizada en `public/ilustraciones/nombre.webp`, configura `illustration: '/ilustraciones/nombre.webp'` y agrega descripción y crédito en `illustrationAlt`. La portada CSS es decorativa, no sustituye las ilustraciones de la obra requeridas por el profesor.
+Guarda la v oz en `public/audio/nombre.mp3` y configura `audio: '/audio/nombre.mp3'`. La grabación debe incluir la MISMA ficha, resumen y enseñanzas. Guarda una ilustración autorizada en `public/ilustraciones/nombre.webp`, configura `illustration: '/ilustraciones/nombre.webp'` y agrega descripción y crédito en `illustrationAlt`. La portada CSS es decorativa, no sustituye las ilustraciones de la obra requeridas por el profesor.
 
 Al publicar de verdad cambia `status: 'published'` y `publishedAt: 'AAAA-MM-DD'` por la fecha real local de México. `plannedDate` es únicamente el turno previsto. No retrofeches publicaciones. Los borradores son revisables por enlace; NO contienen secretos ni están protegidos por autenticación. No existe administrador, base de datos ni programación automática.
 

@@ -2506,5 +2506,5 @@ export const socialProfiles: {
 }[] = [
   { name: 'Instagram', url: 'https://www.instagram.com/entr_elineasblog/' },
   { name: 'Facebook', url: 'https://www.facebook.com/entrelineasblog1' },
-  { name: 'TikTok', url: 'https://www.tiktok.com/@entr_elineasblog' },
+  { name: 'X', url: 'https://x.com/Entrelineassss' },
 ];
